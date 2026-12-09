@@ -19,16 +19,16 @@ export const About = () => {
             {/* Left Content */}
             <div className="flex-1 max-w-2xl">
               <p className="mb-6 text-lg leading-relaxed">
-                I am currently a <span className="font-bold">Product Data Engineer</span> at{" "}
+                I most recently served as a <span className="font-bold">Project Manager</span> at{" "}
                 <a
-                  href="https://www.anduril.com/mission"
+                  href="https://centr.com/about-us"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#64FFDA] font-semibold hover:underline"
                 >
-                  Anduril
+                  Centr
                 </a>{" "}
-                on the <span className="text-gray-300 font-semibold">Configuration Management</span> team, maintaining <span className="text-gray-300 font-semibold">BOM management standards</span>, defining <span className="text-gray-300 font-semibold">change management fundamentals</span>, and driving <span className="text-gray-300 font-semibold">BOM data analytics</span>.
+                on the <span className="text-gray-300 font-semibold">New Product Development</span> team, leading product launches, supplier onboarding, and manufacturing execution.
                 Currently pursuing an <span className="text-gray-300 font-semibold">Associate of Science</span> in <span className="text-gray-300 font-semibold">Mechanical Engineering</span> at{" "}
                 <a
                   href="https://www.norcocollege.edu"
@@ -49,13 +49,11 @@ export const About = () => {
                     <p><span className="text-[#64FFDA]">▸</span> Jira</p>
                     <p><span className="text-[#64FFDA]">▸</span> Asana</p>
                     <p><span className="text-[#64FFDA]">▸</span> CATIA V5</p>
-                    <p><span className="text-[#64FFDA]">▸</span> NX</p>
                   </div>
                   <div>
                     <p><span className="text-[#64FFDA]">▸</span> SolidWorks</p>
                     <p><span className="text-[#64FFDA]">▸</span> Confluence</p>
                     <p><span className="text-[#64FFDA]">▸</span> 3DExperience</p>
-                    <p><span className="text-[#64FFDA]">▸</span> Teamcenter</p>
                   </div>
                 </div>
               </div>
